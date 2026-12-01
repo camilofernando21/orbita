@@ -160,4 +160,4 @@ Além disso:
 ## Integrantes
 
 - Camilo Fernando Bomfim
-- Lucas
+- Lucas Pereira
